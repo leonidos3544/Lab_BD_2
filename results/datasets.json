@@ -1,0 +1,26 @@
+{
+  "small": {
+    "counts": {
+      "customers": 500,
+      "warehouses": 20,
+      "parcels": 2000,
+      "tracking_events": 10000
+    },
+    "sha256": "41117af565eca9e0f343463a8949d44beb10b85e1de3a7fbdfb26692407d1b55",
+    "delivered_fraction": 0.82,
+    "selected_parcel": 1,
+    "selected_parcel_events": 30
+  },
+  "large": {
+    "counts": {
+      "customers": 5000,
+      "warehouses": 20,
+      "parcels": 20000,
+      "tracking_events": 100000
+    },
+    "sha256": "a8d3a6e9b65e4ab0d7142ff6f71eeb61773d1e48ab75d3fef83786be7ad52184",
+    "delivered_fraction": 0.82,
+    "selected_parcel": 1,
+    "selected_parcel_events": 30
+  }
+}

@@ -1,0 +1,2 @@
+4 | 0 | 182 | SCAN tracking_events
+20 | 0 | 0 | USE TEMP B-TREE FOR ORDER BY

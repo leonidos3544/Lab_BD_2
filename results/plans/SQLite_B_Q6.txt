@@ -1,0 +1,6 @@
+2 | 0 | 0 | CO-ROUTINE ranked
+5 | 2 | 0 | CO-ROUTINE (subquery-3)
+8 | 5 | 180 | SCAN tracking_events USING COVERING INDEX idx_events_warehouse_time
+26 | 2 | 182 | SCAN (subquery-3)
+77 | 0 | 182 | SCAN ranked
+90 | 0 | 0 | USE TEMP B-TREE FOR ORDER BY

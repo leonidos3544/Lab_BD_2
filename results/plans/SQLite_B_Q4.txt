@@ -1,0 +1,4 @@
+8 | 0 | 59 | SCAN w
+10 | 0 | 132 | SEARCH e USING COVERING INDEX idx_events_warehouse_parcel (warehouse_id=?)
+51 | 0 | 0 | USE TEMP B-TREE FOR count(DISTINCT)
+54 | 0 | 0 | USE TEMP B-TREE FOR ORDER BY

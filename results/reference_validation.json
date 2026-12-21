@@ -1,0 +1,86 @@
+[
+  {
+    "size": "small",
+    "query": "Q1",
+    "rows": 30,
+    "sha256": "4d5dee6bc3ef6dffbe207dc334cedd0a290b2f307a17be036bff3836fc9dae36",
+    "python_reference_equal": true
+  },
+  {
+    "size": "small",
+    "query": "Q2",
+    "rows": 1640,
+    "sha256": "dec02a7e7311c7f724694f6084bb352c8fd06fd4fc3aa5144b7441321445cfce",
+    "python_reference_equal": true
+  },
+  {
+    "size": "small",
+    "query": "Q3",
+    "rows": 10,
+    "sha256": "de67ff47a651d399ecc5306825c45ab10769c4187c95b35d9133d154b93114d1",
+    "python_reference_equal": true
+  },
+  {
+    "size": "small",
+    "query": "Q4",
+    "rows": 20,
+    "sha256": "276b4c442749c0588add29f8ee0b3c01820fb124773856d3c2aa11033848cc9a",
+    "python_reference_equal": true
+  },
+  {
+    "size": "small",
+    "query": "Q5",
+    "rows": 274,
+    "sha256": "31748d5e1b86dcf293ab1fb68682b842f9945bd707336ae8742fdd86a8559ada",
+    "python_reference_equal": true
+  },
+  {
+    "size": "small",
+    "query": "Q6",
+    "rows": 60,
+    "sha256": "b5d34c61edfeda617f290c31f5351ca84ee7bb79ddd5ca560b0bf51718aef95f",
+    "python_reference_equal": true
+  },
+  {
+    "size": "large",
+    "query": "Q1",
+    "rows": 30,
+    "sha256": "37c21e795e31d2d8140f3c24b45b248b175ef2fc204bd3304f7b049bec39ee64",
+    "python_reference_equal": true
+  },
+  {
+    "size": "large",
+    "query": "Q2",
+    "rows": 16400,
+    "sha256": "20f8332241fc0258112bbd71fa499ab4275336c1611d09c4234d70812283578c",
+    "python_reference_equal": true
+  },
+  {
+    "size": "large",
+    "query": "Q3",
+    "rows": 10,
+    "sha256": "8bbdd2cea15765d3ec2d1729edea7e3bd11cab54e975428893da73645d90728b",
+    "python_reference_equal": true
+  },
+  {
+    "size": "large",
+    "query": "Q4",
+    "rows": 20,
+    "sha256": "23daa36b419afddc7ca5f4390a8ac97f6b12f68df588750cd0a662daf418c7cc",
+    "python_reference_equal": true
+  },
+  {
+    "size": "large",
+    "query": "Q5",
+    "rows": 2730,
+    "sha256": "832daeb607c0baa87f38fa9c742718333c7d7504d9745e437abb610962df0d44",
+    "python_reference_equal": true
+  },
+  {
+    "size": "large",
+    "query": "Q6",
+    "rows": 60,
+    "sha256": "0637f82a4946e4953897ac99dca182703805e021b09988c827f858c9a4df3755",
+    "python_reference_equal": true
+  }
+]

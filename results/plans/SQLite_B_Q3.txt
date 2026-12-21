@@ -1,0 +1,1 @@
+5 | 0 | 57 | SEARCH tracking_events USING INDEX idx_events_parcel_time (parcel_id=?)

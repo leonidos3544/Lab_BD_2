@@ -1,0 +1,13 @@
+Incremental Sort  (cost=735.39..15948.72 rows=100000 width=28) (actual time=50.284..65.478 rows=60 loops=1)
+  Sort Key: tracking_events.warehouse_id, (row_number() OVER (?))
+  Presorted Key: tracking_events.warehouse_id
+  Full-sort Groups: 2  Sort Method: quicksort  Average Memory: 26kB  Peak Memory: 26kB
+  Buffers: shared hit=100368
+  ->  WindowAgg  (cost=0.50..8554.46 rows=100000 width=28) (actual time=0.073..65.430 rows=60 loops=1)
+        Run Condition: (row_number() OVER (?) <= 3)
+        Buffers: shared hit=100368
+        ->  Index Only Scan using idx_events_warehouse_time on tracking_events  (cost=0.42..6554.46 rows=100000 width=20) (actual time=0.067..58.515 rows=100000 loops=1)
+              Heap Fetches: 100000
+              Buffers: shared hit=100368
+Planning Time: 0.128 ms
+Execution Time: 65.510 ms

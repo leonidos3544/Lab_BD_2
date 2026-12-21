@@ -1,0 +1,13 @@
+Sort  (cost=26.90..26.92 rows=6 width=24) (actual time=0.046..0.048 rows=30 loops=1)
+  Sort Key: id
+  Sort Method: quicksort  Memory: 26kB
+  Buffers: shared hit=3
+  ->  Bitmap Heap Scan on tracking_events  (cost=4.34..26.82 rows=6 width=24) (actual time=0.033..0.037 rows=30 loops=1)
+        Recheck Cond: (parcel_id = '1'::smallint)
+        Heap Blocks: exact=1
+        Buffers: shared hit=3
+        ->  Bitmap Index Scan on idx_events_parcel_id  (cost=0.00..4.34 rows=6 width=0) (actual time=0.012..0.013 rows=30 loops=1)
+              Index Cond: (parcel_id = '1'::smallint)
+              Buffers: shared hit=2
+Planning Time: 0.085 ms
+Execution Time: 0.063 ms

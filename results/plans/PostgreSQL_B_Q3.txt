@@ -1,0 +1,15 @@
+Limit  (cost=26.90..26.92 rows=6 width=24) (actual time=0.036..0.037 rows=10 loops=1)
+  Buffers: shared hit=3
+  ->  Sort  (cost=26.90..26.92 rows=6 width=24) (actual time=0.035..0.035 rows=10 loops=1)
+        Sort Key: event_time DESC, id DESC
+        Sort Method: top-N heapsort  Memory: 26kB
+        Buffers: shared hit=3
+        ->  Bitmap Heap Scan on tracking_events  (cost=4.34..26.82 rows=6 width=24) (actual time=0.019..0.023 rows=30 loops=1)
+              Recheck Cond: (parcel_id = '1'::smallint)
+              Heap Blocks: exact=1
+              Buffers: shared hit=3
+              ->  Bitmap Index Scan on idx_events_parcel_id  (cost=0.00..4.34 rows=6 width=0) (actual time=0.012..0.013 rows=30 loops=1)
+                    Index Cond: (parcel_id = '1'::smallint)
+                    Buffers: shared hit=2
+Planning Time: 0.095 ms
+Execution Time: 0.051 ms

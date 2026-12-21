@@ -1,0 +1,89 @@
+{
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "sqlite": "3.50.4",
+  "client": "psycopg 3.3.10",
+  "clock": "perf_counter",
+  "warmups": 2,
+  "repetitions": 7,
+  "seed": 2026,
+  "params": {
+    "parcel_id": 1,
+    "event_type": "arrived",
+    "start": "2026-01-10 00:00:00",
+    "end": "2026-01-12 00:00:00"
+  },
+  "run_utc": "2026-12-09T15:05:59.517463+00:00",
+  "hardware": {
+    "cpu": "AMD Ryzen 5 4500U with Radeon Graphics         ",
+    "disks": [
+      {
+        "FriendlyName": "SSSTC CL1-4D256",
+        "MediaType": "SSD"
+      }
+    ],
+    "ram_bytes": 16499134464
+  },
+  "postgresql": "PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "postgres_settings": {
+    "effective_cache_size": "524288",
+    "fsync": "on",
+    "jit": "on",
+    "max_parallel_workers_per_gather": "2",
+    "random_page_cost": "4",
+    "shared_buffers": "16384",
+    "synchronous_commit": "on",
+    "work_mem": "4096",
+    "TimeZone": "UTC"
+  },
+  "sqlite_settings": {
+    "foreign_keys": [
+      [
+        1
+      ]
+    ],
+    "journal_mode": [
+      [
+        "delete"
+      ]
+    ],
+    "synchronous": [
+      [
+        2
+      ]
+    ],
+    "cache_size": [
+      [
+        -2000
+      ]
+    ],
+    "page_size": [
+      [
+        4096
+      ]
+    ],
+    "temp_store": [
+      [
+        0
+      ]
+    ],
+    "automatic_index": [
+      [
+        1
+      ]
+    ]
+  },
+  "postgres_setting_units": {
+    "effective_cache_size": "8kB",
+    "shared_buffers": "8kB",
+    "work_mem": "kB"
+  },
+  "docker": {
+    "ServerVersion": "29.7.2",
+    "OperatingSystem": "Docker Desktop",
+    "NCPU": 6,
+    "MemTotal": 7990906880,
+    "Driver": "overlayfs"
+  },
+  "postgres_image": "sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9"
+}

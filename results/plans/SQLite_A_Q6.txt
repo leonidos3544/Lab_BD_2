@@ -1,0 +1,7 @@
+2 | 0 | 0 | CO-ROUTINE ranked
+5 | 2 | 0 | CO-ROUTINE (subquery-3)
+8 | 5 | 182 | SCAN tracking_events
+20 | 5 | 0 | USE TEMP B-TREE FOR ORDER BY
+40 | 2 | 182 | SCAN (subquery-3)
+91 | 0 | 182 | SCAN ranked
+104 | 0 | 0 | USE TEMP B-TREE FOR ORDER BY
