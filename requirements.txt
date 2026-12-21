@@ -1,0 +1,4 @@
+psycopg[binary]==3.3.10
+matplotlib==3.11.2
+reportlab==5.0.1
+python-docx==1.2.0
